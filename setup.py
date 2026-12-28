@@ -13,7 +13,7 @@ setup(
     author_email="dynatrace_extensions@moviri.com",
     install_requires=[
         "urllib3>=2.6.3",
-        "requests>=2.23.0",
+        "requests>=2.33.0",
         "packaging>=26.0",
         "setuptools>=80.10.2",
     ],
