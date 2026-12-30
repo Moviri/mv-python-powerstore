@@ -364,7 +364,7 @@ class Configuration:
                 )
                 del modify_parameters["password"]
                 del modify_parameters["current_password"]
-                LOG.info("Modifying passwords: '%s'", payload)
+                LOG.info("Modifying local user password fields")
 
             for key, value in modify_parameters.items():
                 if value is not None:
